@@ -1,0 +1,33 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "John Esonu",
+  "license": "ISC",
+  "description": "connecting express to mongodb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Esjen/j.esonuIGhub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Esjen/j.esonuIGhub/issues"
+  },
+  "homepage": "https://github.com/Esjen/j.esonuIGhub#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "env": "^0.0.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.16.5",
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
